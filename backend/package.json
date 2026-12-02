@@ -1,0 +1,37 @@
+{
+  "name": "lead-management-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API for Lead Management System (Express + MongoDB + Mongoose + JWT)",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed/seedData.js",
+    "test": "node --test tests/api.test.js",
+    "verify": "node --check src/server.js && node --check src/app.js"
+  },
+  "keywords": [
+    "crm",
+    "lead-management",
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0"
+  }
+}
